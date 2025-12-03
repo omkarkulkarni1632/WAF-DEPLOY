@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAFinity - Request Checker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="/" class="logo">
+                <span class="logo-icon">🛡️</span>
+                <span class="logo-text">WAFinity</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Checker Section -->
+    <section class="checker-section">
+        <div class="cyber-grid"></div>
+        
+        <div class="checker-container">
+            <div class="checker-header">
+                <h2>Security Request Checker</h2>
+                <p>Enter your request below to analyze potential security threats using our advanced AI detection system.</p>
+            </div>
+
+            <div class="input-group">
+                <textarea id="user-input" 
+                       placeholder="Enter your request to check for potential threats..."
+                       autocomplete="off"
+                       rows="3"></textarea>
+                <button class="neon-btn" id="submit-btn">Analyze Request</button>
+            </div>
+            
+            <div id="loading">
+                <div class="loading-spinner"></div>
+                Analyzing request pattern...
+            </div>
+            
+            <div id="result"></div>
+
+            <!-- Security Intelligence Hub -->
+            <div class="security-tips">
+                <div class="tip-header">
+                    <h3>🛡️ Security Intelligence Hub</h3>
+                    <div class="tip-nav">
+                        <button class="tip-nav-btn prev">←</button>
+                        <button class="tip-nav-btn next">→</button>
+                    </div>
+                </div>
+                <div class="tip-container">
+                    <!-- Slides will be populated by home.js -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="{{ url_for('static', filename='home.js') }}" defer></script>
+</body>
+</html>
